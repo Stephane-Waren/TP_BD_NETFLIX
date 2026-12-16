@@ -91,6 +91,8 @@ entity Jeu {
 entity Documentaire {
     *id : int <<pk>>
     *titre : text
+    description : text
+    *duree : time
     *date_publication : timestamp
     description : text
 }
@@ -168,6 +170,8 @@ Jeu "0..*" -- "1..*"Realisateur
 
 [//]: # (Diagramme Physique)
 
+## DIAGRAMME PHYSIQUE
+
 ```plantuml
 @startuml
 !define TABLE(name,desc) class name as "desc" << (T,#FFAAAA) >>
@@ -230,6 +234,8 @@ TABLE(Jeu,"Jeu") {
 TABLE(Documentaire,"Documentaire") {
     *PK(id) : int
     *titre : text
+    description : text
+    *duree : time
     *date_publication : timestamp
     description : text
 }
