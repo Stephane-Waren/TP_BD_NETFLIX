@@ -441,3 +441,5 @@ Pour installer la base:
 - D'abord excecuter le script de creation du fichier netflix_create.sql;
 - Ensuite une fois la base creer ,execute le fichier pour inserer les donnees fictives dans la base dans le fichier netflix_insert;
 - Pour tester quelques requetes execute le fichier netflix_select;
+
+lien vers la video: https://cegepdrummond-my.sharepoint.com/:v:/g/personal/stephanewaren_mbianjeundje_etu_cegepdrummond_ca/IQAto64ssFKhQrz89m8SyYCkAXl0vSw8_s3PmBt4w73t2kk?e=eHSein
