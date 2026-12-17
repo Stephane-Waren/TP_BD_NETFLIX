@@ -66,7 +66,7 @@ entity Film {
     *id : int <<pk>>
     *titre : text
     description : text
-    *duree : time
+    *duree : int
     *date_publication : timestamp
     age_moyen : int
 }
@@ -76,7 +76,7 @@ entity Serie {
     *titre : text
     description : text
     *nbr_saison : int
-    *date_publication : timestamp
+    *date_publication : date
     age_moyen : int
 }
 
@@ -84,7 +84,7 @@ entity Jeu {
     *id : int <<pk>>
     *titre : text
     description : text
-    *date_publication : timestamp
+    *date_publication : date
     age_moyen : int
 }
 
@@ -92,7 +92,7 @@ entity Documentaire {
     *id : int <<pk>>
     *titre : text
     description : text
-    *duree : time
+    *duree : int
     *date_publication : timestamp
     description : text
 }
@@ -209,7 +209,7 @@ TABLE(Film,"Film") {
     *PK(id) : int 
     *titre : text
     description : text
-    *duree : time
+    *duree : int
     *date_publication : timestamp
     age_moyen : int
 }
@@ -219,7 +219,7 @@ TABLE(Serie,"Serie") {
     *titre : text
     description : text
     *nbr_saison : int
-    *date_publication : timestamp
+    *date_publication : date
     age_moyen : int
 }
 

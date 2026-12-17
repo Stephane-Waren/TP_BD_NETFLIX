@@ -33,7 +33,7 @@ create table film
     id               integer primary key generated always as identity,
     titre            text      not null,
     description      text,
-    duree            time      not null,
+    duree            integer      not null,
     date_publication timestamp not null,
     age_moyen        integer
 );
@@ -43,7 +43,7 @@ create table serie
     titre            text      not null,
     description      text,
     nbr_saison       integer   not null,
-    date_publication timestamp not null,
+    date_publication date not null,
     age_moyen        integer
 );
 create table jeu
@@ -51,7 +51,7 @@ create table jeu
     id               integer primary key generated always as identity,
     titre            text      not null,
     description      text,
-    date_publication timestamp not null,
+    date_publication date not null,
     age_moyen        integer
 );
 create table documentaire
@@ -59,7 +59,7 @@ create table documentaire
     id               integer primary key generated always as identity,
     titre            text      not null,
     description      text,
-    duree            time      not null,
+    duree            integer      not null,
     date_publication timestamp not null
 );
 create table acteur
@@ -81,7 +81,7 @@ create table profil
     id             integer primary key generated always as identity,
     categorie      categorie_enum not null,
     titre          varchar(20)    not null,
-    date_creation  timestamp      not null,
+    date_creation  timestamp      not null default current_timestamp,
     id_utilisateur integer        not null,
     constraint fk_profil_utilisateur
         foreign key (id_utilisateur) references utilisateur (id)
@@ -129,7 +129,7 @@ create table episode
     description   text,
     numero        integer not null,
     numero_saison integer not null,
-    duree         time    not null,
+    duree         integer    not null,
     id_saison     integer not null,
     constraint fk_episode_saison
         foreign key (id_saison) references saison (id)
