@@ -434,3 +434,10 @@ Realisateur_Jeu "0..*" -- "1" Realisateur
 @enduml
 ```
 
+
+## GUIDE D'INSTALLATION
+
+Pour installer la base:
+- D'abord excecuter le script de creation du fichier netflix_create.sql;
+- Ensuite une fois la base creer ,execute le fichier pour inserer les donnees fictives dans la base dans le fichier netflix_insert;
+- Pour tester quelques requetes execute le fichier netflix_select;
